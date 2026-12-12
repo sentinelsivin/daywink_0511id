@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Daywink</string>
+    <string name="pattern_home">EEEE, MMMM d</string>
+    <string name="pattern_long">MMMM d, yyyy</string>
+
+    <string name="today">Today</string>
+    <string name="empty_title">Your day is still empty</string>
+    <string name="empty_hint">Shoot your first clip</string>
+    <string name="piece_of">Clip %1$d of %2$d</string>
+    <string name="sound_on">Turn sound on</string>
+    <string name="sound_off">Turn sound off</string>
+    <string name="caption">Caption</string>
+    <string name="all_pieces">All clips</string>
+    <string name="delete_piece">Delete clip</string>
+    <string name="build_day">Make today\'s video</string>
+    <string name="calendar">Calendar</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="play">Play</string>
+
+    <string name="prev_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="days_shot">Days filmed: %1$d</string>
+
+    <string name="theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+    <string name="reminders">Reminders</string>
+    <string name="remind_to_shoot">Remind me to film</string>
+    <string name="remind_hint">If you already have a clip this hour, no reminder is sent.</string>
+    <string name="from">From</string>
+    <string name="until">Until</string>
+    <string name="earlier">Earlier</string>
+    <string name="later">Later</string>
+    <string name="every_hour">Every hour</string>
+    <string name="every_2h">Every 2 h</string>
+    <string name="every_3h">Every 3 h</string>
+    <string name="evening_digest">Evening summary</string>
+    <string name="shoot_quality">Recording quality</string>
+    <string name="storage_note">Clips are stored in Movies/Daywink/Clips and finished videos in Movies/Daywink. Everything stays on your phone.</string>
+
+    <string name="camera_needed">Daywink needs camera access to film</string>
+    <string name="allow">Allow</string>
+    <string name="record_failed">The clip wasn\'t recorded. Please try again</string>
+    <string name="close">Close</string>
+    <string name="horizontal">Horizontal</string>
+    <string name="vertical">Vertical</string>
+    <string name="switch_camera">Switch camera</string>
+    <string name="seconds_short">%1$d sec</string>
+    <string name="shot">Got it</string>
+    <string name="retake">Retake</string>
+    <string name="keep">Keep</string>
+
+    <string name="delete_title">Delete the %1$s clip?</string>
+    <string name="delete_text">The file will be removed from your phone. You can\'t film this moment again: time only moves forward.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="day_empty">No clips on this day</string>
+    <string name="pieces_total">Clips: %1$d · %2$s</string>
+    <string name="video_sound_on">Turn on sound in video</string>
+    <string name="video_sound_off">Turn off sound in video</string>
+
+    <string name="export">Export</string>
+    <string name="format">Format</string>
+    <string name="format_vertical">Vertical 9:16</string>
+    <string name="format_horizontal">Horizontal 16:9</string>
+    <string name="other_orientation">Clips in the other orientation</string>
+    <string name="fit_blur">Blurred background</string>
+    <string name="fit_crop">Crop</string>
+    <string name="quality">Quality</string>
+    <string name="sound">Sound</string>
+    <string name="keep_sound">Keep clip sound</string>
+    <string name="build_video">Make video</string>
+    <string name="building_day">Making your video. You can leave the app</string>
+    <string name="stop">Cancel</string>
+    <string name="done">Done!</string>
+    <string name="saved_album">Your video is in the gallery, in the Daywink album</string>
+    <string name="open">Open</string>
+    <string name="share">Share</string>
+    <string name="share_video">Share video</string>
+
+    <string name="export_channel">Making video</string>
+    <string name="export_failed">Couldn\'t make the video: %1$s</string>
+    <string name="no_space">Not enough storage: about %1$d MB needed, %2$d MB free.</string>
+    <string name="gallery_rejected">the gallery rejected the file</string>
+    <string name="not_saved">The video was made but not saved to the gallery: %1$s</string>
+    <string name="building_video">Making video</string>
+
+    <string name="remind_title">What\'s happening right now?</string>
+    <string name="remind_text">Film a few seconds of today</string>
+    <string name="digest_title">Your day is ready</string>
+    <string name="digest_text">Clips today: %1$d. Ready to make your video</string>
+    <string name="reminders_channel">Reminders</string>
+    <string name="widget_today">Today: %1$d</string>
+
+    <string name="time_and_date">Time and date</string>
+    <string name="time">Time</string>
+    <string name="date">Date</string>
+    <string name="day">Day and month</string>
+    <string name="year">Year</string>
+    <string name="own_text">Your text</string>
+    <string name="font">Font</string>
+    <string name="font_neutral">Regular</string>
+    <string name="size">Size</string>
+    <string name="size_small">Small</string>
+    <string name="size_medium">Medium</string>
+    <string name="size_large">Large</string>
+    <string name="where_to_show">Position</string>
+    <string name="text_font_note">This font has no Cyrillic letters, so Russian text uses the regular font.</string>
+    <string name="caption_hint">The text stays the same all day. Only the time changes on each clip.</string>
+    <string name="look">Look</string>
+    <string name="mode_video">Video</string>
+    <string name="mode_grid">Day in one frame</string>
+    <string name="grid_hint">Up to 9 clips play at once in a grid, without sound.</string>
+    <string name="effect_strip">Colors of the day</string>
+    <string name="effect_stop">Stop motion</string>
+    <string name="effect_floaters">Floating symbols</string>
+    <string name="effect_card">Closing card</string>
+    <string name="transition">Transition</string>
+    <string name="transition_none">None</string>
+    <string name="transition_star">Star</string>
+    <string name="transition_heart">Heart</string>
+    <string name="transition_sparkle">Sparkle</string>
+    <string name="save_poster">Save day poster</string>
+    <string name="poster_saved">The poster is in the gallery, in the Daywink album</string>
+    <string name="view_frames">Frames</string>
+    <string name="view_colors">Colors</string>
+    <string name="language">Language</string>
+    <string name="language_system">System</string>
+    <string name="tab_video">Video</string>
+    <string name="tab_caption">Caption</string>
+</resources>

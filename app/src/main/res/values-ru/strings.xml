@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Денёк</string>
+    <string name="pattern_home">d MMMM, EEEE</string>
+    <string name="pattern_long">d MMMM yyyy</string>
+
+    <string name="today">Сегодня</string>
+    <string name="empty_title">Денёк пока пустой</string>
+    <string name="empty_hint">Сними первый кусочек</string>
+    <string name="piece_of">Кусочек %1$d из %2$d</string>
+    <string name="sound_on">Включить звук</string>
+    <string name="sound_off">Выключить звук</string>
+    <string name="caption">Подпись</string>
+    <string name="all_pieces">Все кусочки</string>
+    <string name="delete_piece">Удалить кусочек</string>
+    <string name="build_day">Собрать видео дня</string>
+    <string name="calendar">Календарь</string>
+    <string name="settings">Настройки</string>
+    <string name="back">Назад</string>
+    <string name="play">Играть</string>
+
+    <string name="prev_month">Предыдущий месяц</string>
+    <string name="next_month">Следующий месяц</string>
+    <string name="days_shot">Снято дней: %1$d</string>
+
+    <string name="theme">Тема</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_system">Системная</string>
+    <string name="reminders">Напоминания</string>
+    <string name="remind_to_shoot">Напоминать снимать</string>
+    <string name="remind_hint">Если в этот час кусочек уже есть, напоминание не придёт.</string>
+    <string name="from">С</string>
+    <string name="until">До</string>
+    <string name="earlier">Раньше</string>
+    <string name="later">Позже</string>
+    <string name="every_hour">Каждый час</string>
+    <string name="every_2h">Раз в 2 ч</string>
+    <string name="every_3h">Раз в 3 ч</string>
+    <string name="evening_digest">Вечерний итог дня</string>
+    <string name="shoot_quality">Качество съёмки</string>
+    <string name="storage_note">Кусочки хранятся в папке Movies/Daywink/Clips, готовые видео в Movies/Daywink. Всё остаётся на телефоне.</string>
+
+    <string name="camera_needed">Чтобы снимать, нужен доступ к камере</string>
+    <string name="allow">Разрешить</string>
+    <string name="record_failed">Кусочек не записался, попробуй ещё раз</string>
+    <string name="close">Закрыть</string>
+    <string name="horizontal">Горизонтально</string>
+    <string name="vertical">Вертикально</string>
+    <string name="switch_camera">Сменить камеру</string>
+    <string name="seconds_short">%1$d сек</string>
+    <string name="shot">Снято</string>
+    <string name="retake">Переснять</string>
+    <string name="keep">Оставить</string>
+
+    <string name="delete_title">Удалить кусочек %1$s?</string>
+    <string name="delete_text">Файл удалится с телефона. Этот момент уже не переснять: время идёт только вперёд.</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="day_empty">В этот день кусочков нет</string>
+    <string name="pieces_total">Кусочков: %1$d · %2$s</string>
+    <string name="video_sound_on">Включить звук в видео</string>
+    <string name="video_sound_off">Выключить звук в видео</string>
+
+    <string name="export">Экспорт</string>
+    <string name="format">Формат</string>
+    <string name="format_vertical">Вертикально 9:16</string>
+    <string name="format_horizontal">Горизонтально 16:9</string>
+    <string name="other_orientation">Клипы другой ориентации</string>
+    <string name="fit_blur">Размытый фон</string>
+    <string name="fit_crop">Обрезать</string>
+    <string name="quality">Качество</string>
+    <string name="sound">Звук</string>
+    <string name="keep_sound">Оставить звук клипов</string>
+    <string name="build_video">Собрать видео</string>
+    <string name="building_day">Собираю денёк. Приложение можно свернуть</string>
+    <string name="stop">Отменить</string>
+    <string name="done">Готово!</string>
+    <string name="saved_album">Видео лежит в галерее, в альбоме Daywink</string>
+    <string name="open">Открыть</string>
+    <string name="share">Поделиться</string>
+    <string name="share_video">Поделиться видео</string>
+
+    <string name="export_channel">Сборка видео</string>
+    <string name="export_failed">Не получилось собрать видео: %1$s</string>
+    <string name="no_space">Не хватает места на телефоне: нужно примерно %1$d МБ, свободно %2$d МБ.</string>
+    <string name="gallery_rejected">галерея не приняла файл</string>
+    <string name="not_saved">Видео собрано, но не сохранилось в галерею: %1$s</string>
+    <string name="building_video">Собираю видео</string>
+
+    <string name="remind_title">Что сейчас происходит?</string>
+    <string name="remind_text">Сними пару секунд для сегодняшнего дня</string>
+    <string name="digest_title">Твой денёк готов</string>
+    <string name="digest_text">Кусочков за сегодня: %1$d. Можно собрать видео</string>
+    <string name="reminders_channel">Напоминания</string>
+    <string name="widget_today">Сегодня: %1$d</string>
+
+    <string name="time_and_date">Время и дата</string>
+    <string name="time">Время</string>
+    <string name="date">Дата</string>
+    <string name="day">Число и месяц</string>
+    <string name="year">Год</string>
+    <string name="own_text">Свой текст</string>
+    <string name="font">Шрифт</string>
+    <string name="font_neutral">Обычный</string>
+    <string name="size">Размер</string>
+    <string name="size_small">Маленький</string>
+    <string name="size_medium">Средний</string>
+    <string name="size_large">Большой</string>
+    <string name="where_to_show">Где показывать</string>
+    <string name="text_font_note">В этом шрифте нет русских букв: русский текст покажется обычным шрифтом.</string>
+    <string name="caption_hint">Текст один на весь день, у каждого кусочка меняется только время.</string>
+    <string name="look">Вид</string>
+    <string name="mode_video">Видео</string>
+    <string name="mode_grid">День одним кадром</string>
+    <string name="grid_hint">До 9 кусочков играют одновременно в сетке, без звука.</string>
+    <string name="effect_strip">Цвета дня</string>
+    <string name="effect_stop">Стоп-моушен</string>
+    <string name="effect_floaters">Парящие символы</string>
+    <string name="effect_card">Финальная карточка</string>
+    <string name="transition">Переход</string>
+    <string name="transition_none">Нет</string>
+    <string name="transition_star">Звезда</string>
+    <string name="transition_heart">Сердце</string>
+    <string name="transition_sparkle">Искра</string>
+    <string name="save_poster">Сохранить постер дня</string>
+    <string name="poster_saved">Постер лежит в галерее, в альбоме Daywink</string>
+    <string name="view_frames">Кадры</string>
+    <string name="view_colors">Цвета</string>
+    <string name="language">Язык</string>
+    <string name="language_system">Системный</string>
+    <string name="tab_video">Видео</string>
+    <string name="tab_caption">Подпись</string>
+</resources>
